@@ -91,3 +91,13 @@ Visit https://github.com/JainElibrary/openmool — you should see the full READM
 2. Enable **Discussions** under Settings → General → Features
 3. Pin the repo to your GitHub profile
 4. Start writing Book 1, Chapter 1! 🎉
+
+
+bash# In your cloned openmool folder:
+
+# 1. Create the folder structure
+mkdir -p hindi-seedha/book-01-script-sound-firstwords/chapters
+mkdir -p hindi-seedha/book-01-script-sound-firstwords/homework
+mkdir -p hindi-seedha/book-01-script-sound-firstwords/exercises
+mkdir -p hindi-seedha/book-01-script-sound-firstwords/audio-scripts
+mkdir -p hindi-seedha/book-01-script-sound-firstwords/assessments
